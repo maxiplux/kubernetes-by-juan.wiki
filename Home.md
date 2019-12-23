@@ -1,0 +1,3 @@
+Welcome to the kubernetes-by-juan wiki!
+kubectl create deployment hello-server --image=gcr.io/google-samples/hello-app:1.0
+kubectl expose deployment hello-server --type=LoadBalancer --port 8080
